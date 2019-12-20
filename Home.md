@@ -26,7 +26,7 @@ Docs, guides and reference for the Black Mage API
 
 * API 
     - API structure and architecture
-        * [Architecture]()
+        * [Architecture](https://github.com/brunolcarli/Black-Mage/wiki/Arquitetura)
         * [Functional Requirements])
         * [Non Functional Requirements])
         * [Techs, tools and frameworks used]()
@@ -54,7 +54,7 @@ Docs, guides and reference for the Black Mage API
 
 * API `todo`
     - Estrutura e arquitetura da API
-        * [Arquitetura]()
+        * [Arquitetura](https://github.com/brunolcarli/Black-Mage/wiki/Arquitetura)
         * [Requisitos funcionais da API]()
         * [Requisitos Não-Funcionais da API]()
         * [Tecnologias utilizadas na API]()
@@ -73,9 +73,6 @@ Docs, guides and reference for the Black Mage API
 | Date       | Name                              | Description                                                                                      | Document version |
 |------------|-----------------------------------|------------------------------------------------------------------------------------------------|---------------------|
 | 19/12/2019 | Bruno L. Carli | Adds project Wiki                  | 0.1                 |
-
-
-<table align="center"><tr><td align="center" width="9999">
-<img src="uploads/966b14da232a8182aab8cc016c1ebc30/Black-Mage-Final-Fantasy-Fire-Decal-Sticker.jpg" align="center" width="150" alt="Project icon">
+| 20/12/2019 | Bruno L. Carli | Adds architecture page                | 0.2                 |
 
 
