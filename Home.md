@@ -27,11 +27,11 @@ Docs, guides and reference for the Black Mage API
 * API 
     - API structure and architecture
         * [Architecture](https://github.com/brunolcarli/Black-Mage/wiki/Arquitetura)
-        * [Functional Requirements])
-        * [Non Functional Requirements])
+        * [Functional Requirements]()
+        * [Non Functional Requirements]()
         * [Techs, tools and frameworks used]()
 * Tutorials `to-do`
-* [BLACK MAGE DOJOKUN]() `important` `read this`
+* [BLACK MAGE DOJOKUN](https://github.com/brunolcarli/Black-Mage/wiki/API-DojoKun) `important` `read this`
 * Command reference:
     - [Create user account]()
     - [Login on the system]()
@@ -59,7 +59,7 @@ Docs, guides and reference for the Black Mage API
         * [Requisitos Não-Funcionais da API]()
         * [Tecnologias utilizadas na API]()
 * Tutoriais
-* [Padrões de desenvolvimento]() `important` `read this`
+* [Padrões de desenvolvimento](https://github.com/brunolcarli/Black-Mage/wiki/API-DojoKun) `important` `read this`
 * Referências de comandos e endpoints da API:
     - [Cadastrar uma conta de usuário]()
     - [Logar no sistema]()
@@ -73,6 +73,6 @@ Docs, guides and reference for the Black Mage API
 | Date       | Name                              | Description                                                                                      | Document version |
 |------------|-----------------------------------|------------------------------------------------------------------------------------------------|---------------------|
 | 19/12/2019 | Bruno L. Carli | Adds project Wiki                  | 0.1                 |
-| 20/12/2019 | Bruno L. Carli | Adds architecture page                | 0.2                 |
+| 20/12/2019 | Bruno L. Carli | Adds architecture page, API Dojokun                | 0.2                 |
 
 
